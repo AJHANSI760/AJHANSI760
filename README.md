@@ -53,7 +53,7 @@ The categories below distinguish project exposure from technologies I am still l
   <img src="https://skillicons.dev/icons?i=java,python,c,javascript,dart,html,css,nodejs,express,flutter,mongodb,mysql,git,github,vscode,androidstudio,postman,linux&theme=dark" alt="Programming, web, mobile, database, and developer tools used in learning and projects" />
 </p>
 
-### Project exposure
+### Project Exposure
 
 - **Java:** Programming and problem-solving practice
 - **Python:** V2V simulation server and AI/ML learning
@@ -91,6 +91,10 @@ The widgets below retrieve public GitHub data through third-party services. Avai
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AJHANSI760&show_icons=true&hide_border=true&bg_color=07111F&title_color=48E5F0&text_color=DCE7F5&icon_color=8B7CFF" alt="GitHub profile statistics for AJHANSI760" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AJHANSI760&layout=compact&hide_border=true&bg_color=07111F&title_color=48E5F0&text_color=DCE7F5" alt="Languages detected in AJHANSI760's public repositories" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=AJHANSI760&hide_border=true&background=07111F&ring=48E5F0&fire=8B7CFF&currStreakLabel=48E5F0&sideLabels=DCE7F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AAFC5" alt="Contribution streak data for AJHANSI760" width="65%" />
 </div>
 
 ## CURRENTLY LEARNING & BUILDING
